@@ -5,6 +5,7 @@ Over time, this wiki will contain game data and information about the game's rul
 Things that need documentation:
 
   - [ ] Farming
+  - [ ] Online multiplayer
   - [ ] Market dynamics (price fluctuations)
   - [ ] Raising cows
   - [ ] Recipes
