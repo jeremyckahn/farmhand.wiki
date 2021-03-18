@@ -1,32 +1,34 @@
-**Basic questions:**
+## How do I get Farmhand?
 
-**1. How do i play the game?**
+Just go to https://jeremyckahn.github.io/farmhand/! Since it's a browser-based game, it's playable on any device and you don't need to download anything.
 
-Answer: It's pretty simple just go to https://jeremyckahn.github.io/farmhand ... and since its idle browser game playable on any device so no download is needed!
+## What should I do first?
 
-**2. How do i start playing the game?**
+At the start of the game you have a $500 loan from the bank. You can take out additional loans if necessary, just make sure you pay them back! Next you should buy some seeds from the Shop. From there you can plant your seeds, water them, and then finally harvest them in the Field. You can then sell your harvested crops from the menu.
 
-Answer: At the start of the game you have 500$ in your account as a starting amount ... You may take further loans from bank just make sure you pay them later! Next you should do is to buy some seeds from shop , then water them and at last harvest them ... the harvested crops can be sold for more money ...To ensure higher profits make sure the selling prices are as high as they could! Everything buy/sell able thing in the game Expect buying and selling of crops and harvest has a fixed amount.
+## I'm not getting good sell prices. What should I do?
 
-**3. Am not getting good selling prices.. what to do now?**
+Prices change each in-game day. You can end the day at any time to get the latest market values. You can repeat this until you get prices that work in your favor and then sell your harvest for incredible profits!
 
-Answer: since prices refresh each day ... you might prefer sleeping and refreshing to a fresh new amount to sell on ... you may repeat the process until you get your desired price and thus you can sell your harvest for insane profits!
+## How do cows work?
 
-**4. How do cows work?**
+Cows can be bought the from "Cows" screen once you buy a cow pen in the Shop. Be sure to buy cows of mixed genders so you can breed them! Buy Cow Feed from the menu in the Cows screen to keep your herd well-fed. After a few days without food, your cows will get hungry and run away! You can hug your cows up to three times a day to keep them happy and producing high-quality milk. You can also set up cows to be hugged automatically by purchasing Hugging Machines.
 
-Answer: Cows can be bought from "cows" section in your menu list... It's recommended to start off by buying two cows of opposite gender, since cows breed free of cost you don't have to waste money buying more cows... Buy fodder from the menu in the same cows section to keep cows intact in your farm ... lack of fodder for a few days might result in all your cows running away! The first two cows need to be set of breed and hug automatically (buy an auto huger for that)...you may sell newly born cows for added profits (max cow limit:30 and max pen limit:2)
+## How do I unlock new crops and achievements?
 
-**5. How do i unlock new crops and achievements?**
+New crops are unlocked as you level up by selling harvested crops and animal products. Achievements are earned by completing various challenges.
 
-Answer: New crops are unlocked as you progress through through game earning higher levels, whereas achievements could be earned by barely completing the task assigned in achievement section of your menu.
+## How do I save/transfer my game progress?
 
-**6. How do I save/transfer my in game progress?**
+Your progress is automatically saved when you end an in-game day. To save at any other time, click on the "Save Game" button in the Settings menu to save your progress. If you'd like to keep several different save files or move them to another device, you can export your data as a JSON file from that same menu. The exported file can then be imported on another device.
 
-Answer: We have more plans for better and safer ways to store your progress in future but for now you may just go to setting and click on "save game" to save your progress...unless you you don't clear your browsing data you wont lose any of that! To prevent any loss of data you may "export game" as well which downloads your full progress into a .json file. The file can be used to "import game" into another device... That will prevent data loss even after your browser history has been cleared!
+## I have a suggestion or found a bug. What should I do?
 
-**7. I have a suggestion/bug... where do i state it?**
+The best way to get something resolved and followed up on is to [open a GitHub issue](https://github.com/jeremyckahn/farmhand/issues/new) describing it.
 
-Answer: You may report your suggestions/bugs in any of these of the stated below platforms to make sure devs see it and reach to you as soon as they can.
+## How can I keep up with the development of the game?
 
-**Discord server:** https://discord.gg/xyzc3drb6j
-**Reddit page:** https://www.reddit.com/r/FarmhandGame/
+You are welcome to join the growing Farmhand community for updates and general discussion here:
+
+  - [![Discord](https://img.shields.io/discord/714539345050075176?label=farmhand)](https://discord.gg/6cHEZ9H)
+  - [![r/FarmhandGame](https://img.shields.io/reddit/subreddit-subscribers/FarmhandGame?style=social)](https://www.reddit.com/r/FarmhandGame/)
