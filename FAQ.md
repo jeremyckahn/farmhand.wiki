@@ -1,4 +1,4 @@
-## How do I get Farmhand?
+## How do I play Farmhand?
 
 Just go to https://jeremyckahn.github.io/farmhand/! Since it's a browser-based game, it's playable on any device and you don't need to download anything.
 
