@@ -31,4 +31,5 @@ The best way to get something resolved and followed up on is to [open a GitHub i
 You are welcome to join the growing Farmhand community for updates and general discussion here:
 
   - [![Discord](https://img.shields.io/discord/714539345050075176?label=farmhand)](https://discord.gg/6cHEZ9H)
+  - [![@farmhandgame](https://badgen.net/twitter/follow/farmhandgame)](https://twitter.com/farmhandgame)
   - [![r/FarmhandGame](https://img.shields.io/reddit/subreddit-subscribers/FarmhandGame?style=social)](https://www.reddit.com/r/FarmhandGame/)
