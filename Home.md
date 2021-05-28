@@ -9,7 +9,7 @@ Things that need documentation:
   - [ ] Market dynamics (price fluctuations)
   - [ ] Raising cows
   - [ ] Recipes
-  - [ ] Achievements
+  - [x] Achievements
   - [ ] Banking
 
 ![Farmhand Banner](https://raw.githubusercontent.com/wiki/jeremyckahn/farmhand/assets/github-banner.png)
