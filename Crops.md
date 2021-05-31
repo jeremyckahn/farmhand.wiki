@@ -1,7 +1,7 @@
 In Farmhand you will grow a lot of crops. Each crop requires being watered every day to grow, and each grows at a different pace. See the table below for more information about each crop.
 
 | Tier | Name | Days to Grow | Stages |
-|------|--------------|--------|
+|------|------|--------------|--------|
 | 1 | Carrot | 5 | 2 |
 | 1 | Pumpkin | 8 | 2 |
 | 1 | Spinach | 6 | 2 |
