@@ -8,7 +8,7 @@ Things that need documentation:
   - [ ] Online multiplayer
   - [ ] Market dynamics (price fluctuations)
   - [ ] Raising cows
-  - [ ] Recipes
+  - [x] Recipes
   - [x] Achievements
   - [ ] Banking
 
