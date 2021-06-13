@@ -12,4 +12,7 @@ Recipes are made in the Workshop. Recipes are unlocked when the player has met t
 | Spaghetti | | Wheat x10, Tomato x2 | Sell 20 Wheat, and 5 Tomato |
 | French Onion Soup | | Onion x5, Cheese x2 | Sell 15 Onion, and 10 Cheese | 
 | Burger | | Bread x1, Cheese x1, Onion x1, Soybean x12, Spinach x1, Tomato x1 | Sell 5 Bread, 5 Cheese, 5 Onion, 25 Soybean, 5 Spinach, and 5 Tomato |
+| Soy Milk | | Soybean x20 | Sell 100 Soybean |
+| Chocolate Soy Milk | | Soy Milk x1, Chocolate x1 | Sell 5 Soy Milk and 5 Chocolate |
+| Tofu | | Soy Milk x4 | Sell 20 Soy Milk |
 | Summer Salad | | Spinach x6, Corn x1, Carrot x1 | Sell 30 Spinach, 5 Corn, and 5 Carrot |
