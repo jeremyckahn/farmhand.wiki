@@ -1,4 +1,6 @@
-Recipes are made in the Workshop. Recipes are unlocked when the player has met the requirements, and can be infinitely created as long as the player has the necessary ingredients. Recipes generally sell for more than the raw ingredients would sell for alone.
+Recipes are made in the Workshop. Recipes are unlocked by selling lots of items at the shop. The requirements to unlock a recipe are related to the ingredients needed to make it, so just keep selling everything! Once unlocked, recipes can be infinitely created in the Workshop as long as the player has the necessary ingredients. Recipes generally sell for more than the raw ingredients would sell for alone.
+
+**The table below may contain spoilers!**
 
 | Recipe Name | Value | Ingredients | Requirements |
 |-------------|-------|-------------|--------------|
@@ -16,3 +18,5 @@ Recipes are made in the Workshop. Recipes are unlocked when the player has met t
 | Chocolate Soy Milk | | Soy Milk x1, Chocolate x1 | Sell 5 Soy Milk and 5 Chocolate |
 | Tofu | | Soy Milk x4 | Sell 20 Soy Milk |
 | Summer Salad | | Spinach x6, Corn x1, Carrot x1 | Sell 30 Spinach, 5 Corn, and 5 Carrot |
+
+New recipes are added to the game regularly, if one is added and you have already met the requirements to unlock it, simply go to the shop and sell any one item to trigger the unlock.
