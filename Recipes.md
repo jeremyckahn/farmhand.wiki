@@ -3,6 +3,7 @@ Recipes are made in the Workshop. Recipes are unlocked when the player has met t
 | Recipe Name | Value | Ingredients | Requirements |
 |-------------|-------|-------------|--------------|
 | Bread | | Wheat x15 | Sell 30 Wheat |
+| Butter | | Grade A Milk x5 | Sell 30 Grade A Milk | 
 | Cheese | | Grade A Milk x8 | Sell 20 Grade A Milk | 
 | Rainbow Cheese | | Grade A Rainbow Milk x10 | Sell 30 Grade A Rainbow Milk |
 | Chocolate | | Chocolate Milk x10 | Sell 25 Chocolate Milk |
