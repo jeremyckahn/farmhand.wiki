@@ -16,7 +16,10 @@ Recipes are made in the Workshop. Recipes are unlocked by selling lots of items 
 | Burger | | Bread x1, Cheese x1, Onion x1, Soybean x12, Spinach x1, Tomato x1 | Sell 5 Bread, 5 Cheese, 5 Onion, 25 Soybean, 5 Spinach, and 5 Tomato |
 | Soy Milk | $1,150 | Soybean x20 | Sell 100 Soybean |
 | Chocolate Soy Milk | $2,688 | Soy Milk x1, Chocolate x1 | Sell 5 Soy Milk and 5 Chocolate |
-| Tofu | $5,5750 | Soy Milk x4 | Sell 20 Soy Milk |
+| Hot Sauce | | Jalapeño x10 |
+| Salsa | | Jalapeño x1, Onion x1, Tomato x1, Corn x1 |
+| Spicy Cheese | | Grade A Milk x10, Jalapeño x4 |
 | Summer Salad | | Spinach x6, Corn x1, Carrot x1 | Sell 30 Spinach, 5 Corn, and 5 Carrot |
+| Tofu | $5,5750 | Soy Milk x4 | Sell 20 Soy Milk |
 
 New recipes are added to the game regularly, if one is added and you have already met the requirements to unlock it, simply go to the shop and sell any one item to trigger the unlock.
