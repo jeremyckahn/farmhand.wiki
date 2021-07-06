@@ -13,3 +13,6 @@ In Farmhand you will grow a lot of crops. Each crop requires being watered every
 | 3 | Tomato | 11 |
 | 4 | Asparagus | 9 |
 | 4 | Jalapeño | 5 |
+| 4 | Watermelon | 12 |
+| 5 | Peas | 5 |
+| 5 | Strawberry | 8 |
