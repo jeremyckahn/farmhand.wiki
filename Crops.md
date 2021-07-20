@@ -2,7 +2,7 @@ In Farmhand you will grow a lot of crops! Each crop requires being watered every
 
 See the table below for more information about each crop!
 
-| Tier | Imagee                                                                                           | Name       | Days to Grow |
+| Tier | Image                                                                                            | Name       | Days to Grow |
 |------|--------------------------------------------------------------------------------------------------|------------|--------------|
 | 1    | ![Carrot](https://github.com/jeremyckahn/farmhand/blob/develop/src/img/items/carrot.png)         | Carrot     | 5            |
 | 1    | ![Pumpkin](https://github.com/jeremyckahn/farmhand/blob/develop/src/img/items/pumpkin.png)       | Pumpkin    | 8            |
