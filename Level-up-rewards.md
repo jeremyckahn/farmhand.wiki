@@ -5,7 +5,7 @@ These are all of the level-specific level up rewards. Every level up not listed 
 | 1     | Carrot Seeds available in the shop     |
 | 2     | Spinach Seeds available in the shop    |
 | 3     | Fertilizer available in the shop       |
-| 4     | Pumpkin Seed available in the shop     |
+| 4     | Pumpkin Seeds available in the shop    |
 | 5     | Sprinklers available in the shop       |
 | 8     | Sprinkler range increased              |
 | 10    | Corn Kernels available in the shop     |
