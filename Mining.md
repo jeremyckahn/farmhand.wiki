@@ -1,5 +1,3 @@
-# Mining
-
 This feature is currently in development!
 
 ## Overview
