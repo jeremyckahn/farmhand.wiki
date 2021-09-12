@@ -32,9 +32,9 @@ The Smelter is an Upgrade that can be purchased from the shop once the Gold Digg
 
 ## Tool Upgrades
 
-Once ingot recipes have been unlocked, tool upgrades become available. Tool upgrades also show up in The Forge area of the Workshop, and require ingots and coal to be created. Unlike other recipes, tool upgrades only need crafted once, and they don't occupy any space in the inventory afterwards.
+Once ingot recipes have been unlocked, tool upgrades become available. Tool upgrades also show up in The Forge area of the Workshop, and require ingots and coal to be created. Unlike other recipes, tool upgrades only need to be crafted once, and they don't occupy any space in the inventory afterwards.
 
-Tool upgrades must be crafted in order, and each provides a bonus to how the tool functions. Upgrades are currently available for the Shovel, and the Scythe.
+Tool upgrades must be crafted in order, and each provides a bonus to how the tool functions. Upgrades are currently available for the Shovel and the Scythe.
 
 ### Shovel Upgrades
 
@@ -56,7 +56,7 @@ When using the shovel, multiple dice rolls are done to spawn resources. The firs
 - Ore spawn chance: 25%
 - Coal spawn chance: 15%
 - Stone spawn chance: 60%
-- Brozen spawn chance: 40%
+- Bronze spawn chance: 40%
 - Iron spawn chance: 33%
 - Silver spawn chance: 20%
 - Gold spawn chance: 7%
