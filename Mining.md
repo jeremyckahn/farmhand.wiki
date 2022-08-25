@@ -6,7 +6,7 @@ Mining is done in the field using the shovel tool. It is unlocked once the Gold 
 
 ## Shovel
 
-The shovel is a field tool that is unlocked as a reward for paying off the initial loan to the bank. Once unlocked, it can be used to dig on empty plots. Digging on a plot has a random chance of producing resources. A plot can only be dug up once per day, and then takes multiple days for the land the regenerate so it can be used again.
+The shovel is a field tool that is unlocked as a reward for reaching level 6. Once unlocked, it can be used to dig empty plots. Digging a plot has a random chance of producing resources. A plot can only be dug up once per day, and then takes multiple days for the land the regenerate so it can be used again.
 
 The shovel behaves the same as other tools with range functionality. It can only be used on empty plots, and has no affect on occupied plots or already shoveled plots.
 
