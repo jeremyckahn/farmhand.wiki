@@ -1,7 +1,3 @@
-In Farmhand you will grow a lot of crops! Each crop requires being watered every day to grow, and each grows at a different pace. Crops are unlocked for purchase in the shop as you level up by selling farm products.
-
-See the table below for more information about each crop!
-
 | Crop                                                                                                                                             | Seed                                                                                                                                    | Unlocked at level | Base value | Days to mature | Tier |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ---------- | -------------- | ---- |
 | ![Carrot](https://raw.githubusercontent.com/jeremyckahn/farmhand/main/src/img/items/carrot.png) Carrot                                           | ![Carrot Seed](https://raw.githubusercontent.com/jeremyckahn/farmhand/main/src/img/items/carrot-seed.png) Carrot Seed                   | 1                 | $15.00     | 5              | 1    |
