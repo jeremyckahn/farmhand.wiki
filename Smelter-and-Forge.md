@@ -3,7 +3,7 @@
 The Smelter and Forge are essential parts of your farm's industrial growth, allowing you to process raw minerals into useful materials and upgrade your equipment.
 
 ## The Smelter
-The Smelter is your first step into metallurgy. You can purchase a **Basic Smelter** from the Shop for **250,000**.
+The Smelter is your first step into metallurgy. You can purchase a **Basic Smelter** from the Shop for **$250,000**.
 
 **Key Features:**
 - **Unlock the Forge:** Purchasing the Smelter is a requirement to access the Forge section in your Workshop.
