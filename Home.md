@@ -6,7 +6,6 @@
 
 This wiki serves as a player-friendly compendium of information about Farmhand's game content and rules. It's a work in progress and all are invited to contribute! Check out the the "Pages" section to see what's been documented so far. Help is needed for authoring content for the following:
 
-  - [ ] Farming
   - [ ] Online multiplayer
   - [ ] Market dynamics (price fluctuations)
   - [ ] Raising cows
