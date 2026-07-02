@@ -7,7 +7,7 @@ Welcome to the wonderful world of farming! Mastering the land is one of the most
 Every delicious food item starts as a tiny seed. Here is how your crops make their way from the soil to your basket:
 
 ### 1. Planting
-To begin, you'll need to select a seed (like a Carrot Seed) and use your **Plant Mode** to place it in an empty plot. Once planted, your seed transforms into a living crop!
+To begin, you'll need to select a seed (like a Carrot Seed) and place it in an empty plot. Once planted, your seed transforms into a living crop!
 
 ### 2. Growth Stages
 Crops don't just "grow" instantly; they progress through different stages of life:
