@@ -32,7 +32,7 @@ You can water your crops one by one or water your entire field at once!
 ### Fertilizing
 Want to speed things up? Fertilizer is your best friend!
 *   **Standard Fertilizer:** Helps your crops grow a little bit faster by giving them a bonus to their "Days Watered" every day.
-*   **Rainbow Fertilizer:** A special premium fertilizer not found in the shop. While it provides the same growth bonus as Standard Fertilizer, it comes with some unique perks:
+*   **Rainbow Fertilizer:** A special premium fertilizer obtained from Rainbow Cows. While it provides the same growth bonus as Standard Fertilizer, it comes with some unique perks:
     *   **Automatic Replanting:** When you harvest a crop from a rainbow-fertilized plot, it will automatically replant the same crop if you have the seeds in your inventory!
     *   **Storm Protection:** If a scarecrow is placed on a rainbow-fertilized plot, it is protected from storm damage. If a scarecrow is destroyed by a storm on such a plot, a new one will be consumed from your inventory to replace it!
     *   **Versatility:** It can be applied to both your crops and your scarecrows.
