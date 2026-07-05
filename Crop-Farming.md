@@ -25,17 +25,20 @@ Growth is powered by two things: **Time** and **Water**.
 A thirsty crop is a sad crop! To keep your garden thriving, you need to provide regular care.
 
 ### Watering
-You can water your crops one by one or water your entire field at once!
-*   **Watering Can:** Use this to water individual plots.
-*   **Watering All:** For those big fields, you can use a field-wide watering action to refresh everything at once!
+To keep your garden thriving, you need to provide regular care! You can water your crops efficiently using the range system.
+
+*   **Watering:** Instead of watering one by one, you can select a plot and use the **Range Slider** to determine how many surrounding plots to water at once. The action is applied in a square radius around the plot you've selected.
+*   **Efficiency:** By adjusting the range slider, you can quickly refresh large areas of your field with a single click!
 
 ### Fertilizing
 Want to speed things up? Fertilizer is your best friend!
+
 *   **Standard Fertilizer:** Helps your crops grow a little bit faster by giving them a bonus to their "Days Watered" every day.
 *   **Rainbow Fertilizer:** A special premium fertilizer obtained from Rainbow Cows. While it provides the same growth bonus as Standard Fertilizer, it comes with some unique perks:
     *   **Automatic Replanting:** When you harvest a crop from a rainbow-fertilized plot, it will automatically replant the same crop if you have the seeds in your inventory!
     *   **Storm Protection:** If a scarecrow is placed on a rainbow-fertilized plot, it is protected from storm damage. If a scarecrow is destroyed by a storm on such a plot, a new one will be consumed from your inventory to replace it!
     *   **Versatility:** It can be applied to both your crops and your scarecrows.
+    *   **Range Control:** Like watering, you can use the **Range Slider** to apply fertilizer to multiple plots at once.
 
 ## ✂️ Harvesting & Tools
 
