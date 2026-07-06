@@ -36,7 +36,7 @@ Want to speed things up? Fertilizer is your best friend!
 *   **Standard Fertilizer:** Helps your crops grow a little bit faster by giving them a bonus to their "Days Watered" every day.
 *   **Rainbow Fertilizer:** A special premium fertilizer obtained from Rainbow Cows. While it provides the same growth bonus as Standard Fertilizer, it comes with some unique perks:
     *   **Automatic Replanting:** When you harvest a crop from a rainbow-fertilized plot, it will automatically replant the same crop if you have the seeds in your inventory!
-    *   **Storm Protection:** If a scarecrow is placed on a rainbow-fertilized plot, it is protected from storm damage. If a scarecrow is destroyed by a storm on such a plot, a new one will be consumed from your inventory to replace it!
+    *   **Storm Protection:** If a scarecrow is placed on a plot with Rainbow Fertilizer, it will be automatically replaced by a scarecrow from your inventory if it would otherwise be destroyed by a storm.
     *   **Versatility:** It can be applied to both your crops and your scarecrows.
     *   **Range Control:** Like watering, you can use the **Range Slider** to apply fertilizer to multiple plots at once.
 
@@ -63,7 +63,7 @@ Crows have a chance to appear and might destroy your crops. It’s a constant ch
 Scarecrows are your first line of defense. 
 *   **Placement:** You can place a scarecrow on an empty plot.
 *   **Protection Zone:** Once a scarecrow is placed in a field, it protects that entire field! Crows will no longer destroy crops in a field that has a scarecrow.
-*   **Rainbow Protection:** You can even use your **Rainbow Fertilizer** on scarecrows to give them that special touch!
+*   **Rainbow Protection:** Applying **Rainbow Fertilizer** to a scarecrow ensures it will be automatically replaced by one from your inventory if it is destroyed by a storm.
 
 ## 💡 Farmer's Tips for Success
 
