@@ -44,7 +44,7 @@ Want to speed things up? Fertilizer is your best friend!
 
 When your crops reach the **Grown** stage, it's time for the best part: the harvest!
 
-*   **The Harvest:** Using **Harvest Mode**, you can collect your mature crops.
+*   **The Harvest:** Use your preferred harvesting tool to collect your mature crops.
 *   **Tool Upgrades:** Not all tools are created equal! As you upgrade your harvesting tools (like your Scythe), you'll notice a bigger reward. 
     *   **Bronze:** +1 extra yield
     *   **Iron:** +2 extra yield
