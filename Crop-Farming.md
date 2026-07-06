@@ -44,13 +44,13 @@ Want to speed things up? Fertilizer is your best friend!
 
 When your crops reach the **Grown** stage, it's time for the best part: the harvest!
 
-*   **The Harvest:** Use your preferred harvesting tool to collect your mature crops.
-*   **Tool Upgrades:** Not all tools are created equal! As you upgrade your harvesting tools (like your Scythe), you'll notice a bigger reward. 
+*   **The Harvest:** Use your Scythe to collect your mature crops.
+*   **Tool Upgrades:** Not all Scythes are created equal! As you upgrade your Scythe, you'll notice a bigger reward for each harvest. 
     *   **Bronze:** +1 extra yield
     *   **Iron:** +2 extra yield
     *   **Silver:** +3 extra yield
     *   **Gold:** +4 extra yield
-    *   *Tip: Investing in a better tool early on can significantly increase your profit over time!*
+    *   *Tip: Investing in a better Scythe early on can significantly increase your profit over time!*
 
 ## 🐦 Protection: Crows & Scarecrows
 
