@@ -8,10 +8,10 @@ Trees in Farmhand have a unique lifecycle. They manage two different "clocks" si
 
 ### Life Stages
 Every tree moves through four distinct stages:
-*   **Seed:** The very beginning of your tree's life.
+*   **Sapling:** The very beginning of your tree's life.
 *   **Growing:** The tree is actively maturing.
-*   **Grown:** The tree has reached full maturity and is ready for its primary purpose.
-*   **Dead:** After reaching the end of its life, the tree is removed from the plot.
+*   **Grown:** The tree has reached full maturity and will begin producing fruit.
+*   **Dead:** After reaching the end of its life, the tree will no longer produce fruit, but can still be chopped down to harvest wood.
 
 ### Growth vs. Age
 *   **Days Grown:** This tracks how far the tree has progressed toward maturity. As this number increases, your sapling will eventually become a full-grown tree.
@@ -49,7 +49,7 @@ If you need building materials, you will use an **Axe** to chop down trees.
 *   **Tool:** Axe
 *   **Result:** Collects wood based on your axe's level.
 *   **Mechanic:** Chopping removes the tree from the forest plot entirely.
-*   **Bonus Fruit:** If a tree is chopped down while it has ripe fruit, those fruits are automatically harvested as a bonus before the tree is removed.
+*   **Fruit:** If a tree is chopped down while it has ripe fruit, those fruits are automatically harvested before the tree is removed.
 *   **Yield:** Note that saplings and growing trees will yield significantly less wood than fully grown or dead trees.
 
 ### Resource Summary
